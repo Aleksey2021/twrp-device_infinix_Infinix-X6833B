@@ -10,4 +10,4 @@ PRODUCT_MAKEFILES := \
 COMMON_LUNCH_CHOICES := \
     twrp_X6833B-user \
     twrp_X6833B-userdebug \
-    twrp_X6833B-ap2a-eng
+    twrp_X6833B-eng
