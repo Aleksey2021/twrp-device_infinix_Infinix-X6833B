@@ -40,7 +40,6 @@ export OF_DONT_PATCH_ENCRYPTED_DEVICE=1
 export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
 export OF_QUICK_BACKUP_LIST="/boot;/data;/nvram;/proinfo;"
 export FOX_DELETE_AROMAFM=1
-export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
 
 # Двоичные файлы OFR
 export FOX_USE_BASH_SHELL=1
@@ -51,24 +50,14 @@ export FOX_USE_XZ_UTILS=1
 export FOX_ASH_IS_BASH=1
 export OF_ENABLE_LPTOOLS=1
 
-#Фонарик не работает 
-# export OF_FL_PATH1=/sys/devices/virtual/torch/torch/torch_level
-
 # OTA
 export OF_KEEP_DM_VERITY=1
 export OF_FIX_OTA_UPDATE_MANUAL_FLASH_ERROR=1
-export OF_DISABLE_MIUI_OTA_BY_DEFAULT=1
 
-# Настройки R12.1
+# Настройки R14.1
 export FOX_MAINTAINER_PATCH_VERSION=$(date +%y%m%d)
 export FOX_BUILD_TYPE="unofficial"
 export OF_MAINTAINER="Aleksey2021"
-
-# Строка состояния
-# export OF_SCREEN_H=2400
-
-# Необходимо для расшифровки большинства ПЗУ laurel_sprout
-export OF_FIX_DECRYPTION_ON_DATA_MEDIA=1
 
 # посмотрим, какие у нас переменные сборки
 if [ -n "$FOX_BUILD_LOG_FILE" -a -f "$FOX_BUILD_LOG_FILE" ]; then
