@@ -1,0 +1,15 @@
+cc_library {
+    name: "android.hardware.security.keymint-V1-ndk_platform",
+    stem: "android.hardware.security.keymint-V1-ndk_platform",
+    srcs: ["shim.cpp"],
+    shared_libs: [
+        "android.hardware.security.keymint-V1-ndk",
+        "libbinder",
+        "libbase",
+        "libbinder_ndk",
+        "libutils",
+        "libcutils",
+    ],
+    ldflags: ["-Wl,--no-as-needed"],
+    vendor: true,
+}
