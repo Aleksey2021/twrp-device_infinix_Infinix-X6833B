@@ -1,3 +1,4 @@
+// Android.bp
 cc_library {
     name: "android.hardware.security.keymint-V1-ndk_platform",
     stem: "android.hardware.security.keymint-V1-ndk_platform",
