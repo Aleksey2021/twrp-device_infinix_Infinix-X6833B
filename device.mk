@@ -94,6 +94,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     update_engine_client
 
-# OrangeFox: keymaster version (требуется при TW_FORCE_KEYMASTER_VER)
+# OrangeFox: keymaster version
 OF_DEFAULT_KEYMASTER_VERSION := 4.1
 
