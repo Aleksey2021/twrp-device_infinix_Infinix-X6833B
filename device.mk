@@ -52,7 +52,9 @@ AB_OTA_POSTINSTALL_CONFIG += \
 
 PRODUCT_PACKAGES += \
     otapreopt_script \
-    checkpoint_gc
+    checkpoint_gc \
+    android.hardware.security.keymint-V1-ndk \
+    android.hardware.security.keymint-V1-ndk_platform
 
 # VNDK
 PRODUCT_TARGET_VNDK_VERSION := 32
