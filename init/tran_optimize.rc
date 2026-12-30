@@ -1,0 +1,14 @@
+    #add more mediaplayer support @rianixia
+service sysui-mod /system/bin/sh /vendor/bin/sysui.sh
+    class late_start
+    user root
+    group root
+    disabled
+    oneshot
+
+on property:sys.boot_completed=1
+    rm /data/user_de/0/com.android.systemui/shared_prefs/oplus_media_controller_config_sp.xml
+    copy /vendor/data/oplus_media_controller_config_sp.xml /data/user_de/0/com.android.systemui/shared_prefs/oplus_media_controller_config_sp.xml
+    restorecon /data/user_de/0/com.android.systemui/shared_prefs/oplus_media_controller_config_sp.xml
+    start sysui-mod
+    

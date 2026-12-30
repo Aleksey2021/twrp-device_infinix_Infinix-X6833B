@@ -1,0 +1,3 @@
+
+on property:debug.tracing.screen_state=1
+	exec_background u:r:init:s0 root shell -- /vendor/bin/init.oddo.sh "DT2W"
